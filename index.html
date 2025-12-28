@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Astro Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="nav">
+    <button onclick="showSlide('astroLuck')">Astro Luck</button>
+    <button onclick="showSlide('wheelGame')">Wheel Spin</button>
+    <button onclick="showSlide('planetGame')">Planet Avoidance</button>
+</div>
+<div class="slides">
+    <div class="slide" id="astroLuck">
+        <div class="mode-switch">
+            <button id="modeBtn">Switch Mode</button>
+        </div>
+        <div class="space">
+            <div class="stars"></div>
+            <div class="sun" id="sunMoon"></div>
+        </div>
+        <div class="scene">
+            <div class="card3d">
+                <h1>🔮</h1>
+                <h2>Astro Luck</h2>
+                <p class="tagline">Cosmic fortune awaits</p>
+                <input type="date" id="dob">
+                <button onclick="showHoroscope()">Reveal Luck</button>
+                <div id="zodiacCard"></div>
+                <div id="luckMeter">
+                    <div id="luckBar"></div>
+                    <span id="luckPercent"></span>
+                </div>
+                <div id="result"></div>
+                <button id="askStarsBtn">Ask the Stars</button>
+            </div>
+        </div>
+    </div>
+    <div class="slide" id="wheelGame">
+        <h1>🎡 Astro Wheel Spin</h1>
+        <div class="wheel-container">
+            <canvas id="wheelCanvas" width="400" height="400"></canvas>
+        </div>
+        <button id="spinBtn">Spin</button>
+        <div id="wheelResult"></div>
+    </div>
+    <div class="slide" id="planetGame">
+        <h1>🚀 Planet Avoidance</h1>
+        <canvas id="planetCanvas" width="600" height="400"></canvas>
+        <p>Use arrow keys to move 🚀. Avoid planets!</p>
+        <div id="scoreDisplay">Score: 0</div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
